@@ -2,6 +2,8 @@
 
 This repository contains the end-to-end portfolio project developed to demonstrate **Advance Power BI**. The project transforms raw sales data into a high-impact, interactive dashboard to answer critical business questions and drive data-driven strategies.
 
+[View the Full Dashboard here](https://app.powerbi.com/groups/me/reports/6e5bed28-d495-44f9-8bbc-5c40d3315124/55dc2fbb6ee707016750?experience=power-bi&bookmarkGuid=deec63304dab087d83d4)
+
 ## 📊 Project Overview
 The primary goal of this dashboard is to provide a holistic view of sales performance, focusing on key metrics such as total revenue, unit sales, shipments, and profitability. The project covers the entire data lifecycle from modeling to interactive storytelling.
 
